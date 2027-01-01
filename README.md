@@ -4,9 +4,9 @@ A cult in Grand Theft Auto VI meets at Lake Tallaloko, wears long-eared masks an
 
 **Full of story spoilers.** Some pictures show blood and partial nudity.
 
-[![The CTZN graph: members, what happens to a guest, helpers and people who got close](images/graph.png)](https://emilanderss0n.github.io/gta6-ctzn/)
+[![The CTZN graph: members, what happens to a guest, helpers and people who got close](images/graph.png)](https://emilanderss0n.github.io/gta6-ctzn/site/graph.html)
 
-**[Open the clickable graph](https://emilanderss0n.github.io/gta6-ctzn/)** and click any dot to see the proof.
+**[Read it as a website](https://emilanderss0n.github.io/gta6-ctzn/)** or **[open the clickable graph](https://emilanderss0n.github.io/gta6-ctzn/site/graph.html)**, where every dot shows the proof.
 
 ## The cult
 

@@ -1,0 +1,404 @@
+.page-intro {
+	display: grid;
+	gap: 0.75rem;
+	margin-bottom: clamp(1.5rem, 3vw, 2.5rem);
+
+	h1 {
+		font-size: clamp(2rem, 5vw, 3rem);
+		letter-spacing: -0.025em;
+	}
+
+	p {
+		max-width: 46rem;
+		font-size: 1.0625rem;
+	}
+}
+
+.map-area {
+	container-type: inline-size;
+	margin-bottom: clamp(3rem, 6vw, 5rem);
+}
+
+.map {
+	--flow: right;
+	position: relative;
+	display: grid;
+	grid-template-columns: repeat(8, minmax(0, 1fr));
+	max-width: 100rem;
+	padding-inline: 2rem;
+
+	@container (max-width: 60rem) {
+		--flow: down;
+		grid-template-columns: minmax(0, 1fr);
+		padding-inline: 0;
+	}
+
+	.map-lines {
+		position: absolute;
+		inset: 0;
+		width: 100%;
+		height: 100%;
+		overflow: visible;
+		pointer-events: none;
+
+		path {
+			fill: none;
+			stroke: var(--ink);
+			stroke-width: 6;
+			stroke-linejoin: round;
+		}
+
+		.is-tie {
+			stroke: var(--meta);
+			stroke-width: 2;
+		}
+	}
+}
+
+.is-trunk {
+	--ink: var(--trunk);
+}
+
+.is-mask {
+	--ink: var(--mask);
+}
+
+.is-chat {
+	--ink: var(--chat);
+}
+
+.is-guest {
+	--ink: var(--guest);
+}
+
+.hub {
+	position: relative;
+	grid-area: 1 / 2 / auto / 5;
+	justify-self: center;
+	display: grid;
+	justify-items: center;
+	gap: 0.5rem;
+	padding: 0.5rem 1rem;
+	border: 0;
+	border-radius: 1rem;
+	background: none;
+	color: var(--heading);
+	font: inherit;
+	cursor: pointer;
+
+	@container (max-width: 60rem) {
+		grid-area: auto;
+		justify-self: start;
+		justify-items: start;
+		padding-inline: 0;
+	}
+
+	&:focus-visible {
+		outline: 2px solid var(--heading);
+		outline-offset: 2px;
+	}
+
+	.signs {
+		width: clamp(12rem, 20cqi, 17rem);
+		aspect-ratio: 480 / 110;
+		background: var(--mask);
+		mask: url("signs.png") center / 100% 100% no-repeat;
+	}
+
+	strong {
+		font-size: 1.25rem;
+		line-height: 1.2;
+	}
+}
+
+.line-name {
+	position: relative;
+	align-self: end;
+	display: flex;
+	align-items: center;
+	gap: 0.9rem;
+
+	@container (max-width: 60rem) {
+		padding: 0 0 0 2.75rem;
+	}
+
+	h2 {
+		color: var(--ink);
+		font-size: 1.25rem;
+		line-height: 1.2;
+	}
+
+	p {
+		color: var(--body);
+		font-size: 0.875rem;
+		line-height: 1.35;
+	}
+
+	img {
+		width: auto;
+		height: 4rem;
+	}
+
+	&.is-trunk h2 {
+		color: var(--heading);
+	}
+
+	&.for-chat {
+		grid-area: 2 / 1 / auto / 3;
+	}
+
+	&.for-mask {
+		grid-area: 2 / 4 / auto / 9;
+		justify-self: end;
+	}
+
+	&.for-guest {
+		grid-area: 5 / 1 / auto / 6;
+		padding-top: 3.5rem;
+	}
+
+	&.for-around {
+		grid-area: 7 / 1 / auto / 6;
+		padding-top: 3.5rem;
+	}
+
+	&.for-close {
+		grid-area: 7 / 6 / auto / 9;
+		padding-top: 3.5rem;
+	}
+
+	&.for-chat,
+	&.for-mask,
+	&.for-guest,
+	&.for-around,
+	&.for-close {
+		@container (max-width: 60rem) {
+			grid-area: auto;
+			justify-self: start;
+			padding-top: 2rem;
+		}
+	}
+}
+
+.station {
+	position: relative;
+	grid-area: var(--row) / var(--column);
+	display: grid;
+	grid-template-rows: 2rem repeat(3, auto);
+	justify-items: center;
+	align-content: start;
+	gap: 0.2rem;
+	padding: 0.75rem 0.4rem 0.5rem;
+	border: 0;
+	border-radius: 0.75rem;
+	background: none;
+	color: var(--heading);
+	font: inherit;
+	line-height: 1.25;
+	text-align: center;
+	cursor: pointer;
+
+	@container (max-width: 60rem) {
+		grid-area: auto;
+		grid-template-columns: 2rem minmax(0, 1fr);
+		grid-template-rows: none;
+		justify-items: start;
+		gap: 0 0.75rem;
+		min-height: 2.75rem;
+		padding: 0.6rem 0;
+		text-align: left;
+
+		&.is-guest {
+			padding-left: 1.75rem;
+		}
+	}
+
+	&:focus-visible {
+		outline: 2px solid var(--heading);
+		outline-offset: 2px;
+	}
+
+	&:hover .dot {
+		scale: 1.25;
+	}
+
+	.dots {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: 0.6rem;
+
+		@container (max-width: 60rem) {
+			grid-row: 1 / span 3;
+			flex-direction: column;
+			justify-self: center;
+			align-self: center;
+		}
+	}
+
+	.dot {
+		width: 1.25rem;
+		height: 1.25rem;
+		border: 5px solid var(--ink);
+		border-radius: 50%;
+		background: var(--page);
+	}
+
+	.name {
+		font-size: 0.9375rem;
+		font-weight: 680;
+		text-wrap: balance;
+	}
+
+	.role {
+		color: var(--body);
+		font-size: 0.8125rem;
+		text-wrap: balance;
+
+		@container (max-width: 60rem) {
+			grid-column: 2;
+		}
+	}
+
+	.now {
+		color: var(--ink);
+		font-size: 0.8125rem;
+		font-weight: 600;
+		text-wrap: balance;
+
+		@container (max-width: 60rem) {
+			grid-column: 2;
+		}
+	}
+
+	&.is-unknown .dot {
+		background: var(--ink);
+	}
+
+	&.is-shared .dot {
+		width: 2rem;
+		height: 2rem;
+		border-width: 7px;
+		border-color: var(--heading);
+	}
+
+	&.is-shared .name {
+		font-size: 1.0625rem;
+	}
+
+	&.is-end .dot {
+		background: var(--ink);
+	}
+}
+
+.tie {
+	position: relative;
+	grid-area: 3 / var(--column) / auto / span 2;
+	justify-self: center;
+	align-self: end;
+	max-width: min(10cqi, 9rem);
+	margin: 1.25rem 0 1.4rem;
+	padding: 0.2rem 0.5rem;
+	border: 0;
+	border-radius: 0.5rem;
+	background: var(--page);
+	color: var(--heading);
+	font: inherit;
+	font-size: 0.8125rem;
+	line-height: 1.25;
+	text-align: center;
+	text-decoration: underline;
+	text-underline-offset: 0.2em;
+	cursor: pointer;
+
+	@container (max-width: 60rem) {
+		grid-area: auto;
+		justify-self: start;
+		max-width: none;
+		margin: 0 0 0 2.25rem;
+		padding-block: 0.4rem;
+		text-align: left;
+	}
+
+	&:focus-visible {
+		outline: 2px solid var(--heading);
+		outline-offset: 2px;
+	}
+}
+
+.details {
+	width: min(25rem, calc(100vw - 2rem));
+	max-height: calc(100dvh - 2rem);
+	margin: 0;
+	padding: 1.25rem;
+	overflow: auto;
+	border: 0;
+	border-radius: 1rem;
+	background: var(--surface);
+	box-shadow: 0 2px 6px light-dark(#0000001f, #00000073), 0 18px 48px light-dark(#00000033, #000000a6);
+	color: var(--body);
+	font-size: 0.9375rem;
+
+	h3 {
+		margin: 0 0 0.75rem;
+		color: var(--heading);
+		font-size: 1.125rem;
+		line-height: 1.25;
+	}
+
+	dl {
+		display: grid;
+		gap: 0.75rem;
+		margin: 0;
+	}
+
+	dt {
+		color: var(--meta);
+		font-size: 0.8125rem;
+	}
+
+	dd {
+		margin: 0;
+	}
+
+	.slide {
+		aspect-ratio: 440 / 248;
+		margin-bottom: 1rem;
+		border-radius: 0.625rem;
+		background: url("../images/ritual-slides.jpg") calc(var(--across) * 33.333%) calc(var(--down) * 50%) / 406.82% auto;
+	}
+
+	.picture {
+		display: block;
+		width: 100%;
+		height: 15rem;
+		margin-bottom: 1rem;
+		border-radius: 0.625rem;
+		object-fit: cover;
+	}
+
+	.read-more {
+		margin-top: 1rem;
+	}
+}
+
+.page-notes {
+	display: grid;
+	gap: 0.75rem;
+	max-width: 46rem;
+
+	h2 {
+		color: var(--heading);
+		font-size: 1.25rem;
+	}
+
+	p {
+		text-wrap: pretty;
+	}
+
+	a {
+		color: var(--heading);
+		text-decoration: underline;
+		text-underline-offset: 0.15em;
+	}
+}

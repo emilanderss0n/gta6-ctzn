@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check it yourself | GTA 6: who is CTZN?</title>
+<meta name="description" content="You need your own copy of the game. Nothing here changes it.">
+<meta property="og:title" content="Check it yourself | GTA 6: who is CTZN?">
+<meta property="og:description" content="You need your own copy of the game. Nothing here changes it.">
+<meta property="og:image" content="https://emilanderss0n.github.io/gta6-ctzn/images/graph.png">
+<meta property="og:url" content="https://emilanderss0n.github.io/gta6-ctzn/site/check-it-yourself.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://emilanderss0n.github.io/gta6-ctzn/site/check-it-yourself.html">
+<link rel="icon" href="../site/icon.png">
+<link rel="stylesheet" href="../site/site.css?v=271570e7">
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to the text</a>
+<header class="site-header">
+<div class="header-inner">
+<a class="site-logo" href="../"><span class="signs"></span><span class="spoken">CTZN, home page</span></a>
+<nav class="site-nav" aria-label="Pages">
+<button class="menu-button" type="button" popovertarget="site-menu" aria-controls="site-menu">Menu</button>
+<ul id="site-menu" class="site-menu" popover="auto">
+<li><a href="../site/graph.html">Graph</a></li>
+<li><a href="../site/members.html">Members</a></li>
+<li><a href="../site/slides.html">Slides</a></li>
+<li><a href="../site/places.html">Places</a></li>
+<li><a href="../site/alphabet.html">Alphabet</a></li>
+<li><a href="../site/clones.html">Clones</a></li>
+<li><a href="../site/meteorites.html">Meteorites</a></li>
+<li><a href="../site/hard-drive-video.html">Hard drive video</a></li>
+<li><a href="../site/endings.html">Endings</a></li>
+<li><a href="../site/other-finds.html">Other mysteries</a></li>
+<li><a href="../site/check-it-yourself.html" aria-current="page">Check it yourself</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<script src="../site/site.js?v=f9221a9a"></script>
+<main class="page has-toc" id="content">
+<article class="prose">
+<h1 id="check-it-yourself">Check it yourself</h1>
+<p>You need your own copy of the game. Nothing here changes it.</p>
+<h2 id="the-easy-way">The easy way</h2>
+<p>Open <a href="https://github.com/bamzcode/plonk-explorer">Plonk Explorer</a>, go to the characters and look at the outfits of Gil Reynolds.</p>
+<h2 id="with-vicerpf">With vicerpf</h2>
+<p><a href="https://github.com/0x000NULL/vicerpf">vicerpf</a> turns the outfit files into readable text. Put your own game folder in place of <code>GAME</code>:</p>
+<pre><code>vicerpf convert &quot;GAME/packs.rpf/packs/base/data/character_kits_streamed.rpf/fa11175ea847539d.zkit&quot; -o out
+</code></pre>
+<div class="table-box"><table>
+<thead>
+<tr>
+<th>Character</th>
+<th>File</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gil Reynolds</td>
+<td><code>fa11175ea847539d.zkit</code></td>
+</tr>
+<tr>
+<td>Andrew Node</td>
+<td><code>479c8a2eaccfea5b.zkit</code></td>
+</tr>
+<tr>
+<td>Giorgio Gallo</td>
+<td><code>fc9a08357559795f.zkit</code></td>
+</tr>
+<tr>
+<td>Dante Fresh</td>
+<td><code>ff4643a0ddd8fa46.zkit</code></td>
+</tr>
+<tr>
+<td>Donatello Lambrini</td>
+<td><code>9fc8a0398122a316.zkit</code></td>
+</tr>
+<tr>
+<td>Camila Fuentes</td>
+<td><code>ebc26226a6ac6c9e.zkit</code></td>
+</tr>
+<tr>
+<td>The President</td>
+<td><code>8a44009e1f112be0.zkit</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The file name is the name64 hash of the character, for example <code>vicerpf hash name64 cs_gil_reynolds</code>.</p>
+<h2 id="what-to-look-for-in-the-text">What to look for in the text</h2>
+<div class="table-box"><table>
+<thead>
+<tr>
+<th>Value</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>0xE6F1F4E4</code></td>
+<td>The tag &quot;masquerade&quot;. <strong>Only these six files have it</strong></td>
+</tr>
+<tr>
+<td><code>0xAA25D3FE</code></td>
+<td>&quot;facemask&quot;. Other characters have this too, for tactical masks</td>
+</tr>
+<tr>
+<td><code>0x2B932451</code></td>
+<td>The label <code>masksnovelty_fr1_048</code>, in Camila's file. It's only a label: the mask the file uses is <code>masksmasquerade_fr1_011</code></td>
+</tr>
+<tr>
+<td><code>0x1B64B98F</code></td>
+<td>A robe. Black in these outfits, white for some others</td>
+</tr>
+<tr>
+<td><code>0xD0F9A71F</code></td>
+<td>A suit jacket. Red in these outfits</td>
+</tr>
+</tbody>
+</table></div>
+<p>All of these are joaat hashes of the lowercase word.</p>
+<div class="table-box"><table>
+<thead>
+<tr>
+<th>Mask model</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>masksmasquerade_mr1_011_fc_un_full</code></td>
+<td>The cult's mask, like on the slides. Used by the five men</td>
+</tr>
+<tr>
+<td><code>masksmasquerade_fr1_011_fc_un_full</code></td>
+<td>The same mask made for a woman. Used by Camila</td>
+</tr>
+<tr>
+<td><code>masksnovelty_mr1_048_fc_un_full</code></td>
+<td>A plain rabbit mask with an elastic band. Used by one unnamed man in <code>840523a8d5e06b7f.zkit</code></td>
+</tr>
+<tr>
+<td><code>masksnovelty_fr1_048_fc_un_full</code></td>
+<td>The plain one made for a woman. No character uses it</td>
+</tr>
+</tbody>
+</table></div>
+<p>To see which character files use a mask, build the index once with <code>vicerpf refs &quot;GAME&quot; build</code>, which takes a few minutes. Then run:</p>
+<pre><code>vicerpf refs &quot;GAME&quot; masksmasquerade_mr1_011_fc_un_full
+</code></pre>
+<h2 id="other-files">Other files</h2>
+<div class="table-box"><table>
+<thead>
+<tr>
+<th>What</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The film on the projector</td>
+<td><code>pack/story000_restofworld/story000_restofworld.rpf/movies/cutscene_exclusive/puzzth_projector.bk2</code></td>
+</tr>
+<tr>
+<td>The hard drive video</td>
+<td><code>pack/story000/story000.rpf/movies/cutscene_exclusive/air_drone_ext_bnk1_01.bk2</code> to <code>03</code></td>
+</tr>
+<tr>
+<td>The screen at the end</td>
+<td><code>bil_pent_bnk_friend_files_01.bk2</code> to <code>04</code>, in the same folder</td>
+</tr>
+<tr>
+<td>The cutscenes</td>
+<td><code>pack/story000/story000.rpf/anim/cinematic/animscene/</code></td>
+</tr>
+<tr>
+<td>The screens and phone photos</td>
+<td><code>data/ttdb/ui/ttdb_ui.ttpf</code></td>
+</tr>
+<tr>
+<td>The gas station</td>
+<td>the model <code>nb_tpk_04_gas</code></td>
+</tr>
+<tr>
+<td>Kenton's shop</td>
+<td>the models that start with <code>ky32b_cha1b</code></td>
+</tr>
+<tr>
+<td>The forest phones</td>
+<td><code>fh_shl_02_ec_forest_phone01</code>, <code>fh_shl_03_ec_forest_phone_02</code> and <code>fh_shl_03_ec_forest_phone_03</code></td>
+</tr>
+<tr>
+<td>The curse paintings</td>
+<td><code>ec_ghost_hotel_dtl</code> in the hotel and <code>int_abd_1_rt_decals</code> in Benson Rentals</td>
+</tr>
+<tr>
+<td>The wrecks</td>
+<td>the models that start with <code>sea_tr_05_bermuda</code> and <code>sea_tr_05_ec_bermuda_wreck</code></td>
+</tr>
+<tr>
+<td>The Leviathan's skull</td>
+<td><code>tr_mari_02_ec_giant_seacreature_skel01</code></td>
+</tr>
+<tr>
+<td>The crash at the retirement home</td>
+<td><code>ec_oldfolkshomemystery_04_rooftop</code></td>
+</tr>
+<tr>
+<td>The framed tower photo</td>
+<td><code>int_off_1_watchtower_mystry_frame</code> and <code>int_trl_2_gfa_watchtower_mystry_frame</code></td>
+</tr>
+<tr>
+<td>The bell of the phones</td>
+<td><code>audio.rpf/9ca9d83f6b873310.rpf/1c373cb58eff78a0</code></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="project-remus">Project Remus</h2>
+<p>The scripts are in <code>pack/story000/story000_script.rpf/6f50e302767e8a04.rpf/</code>. <code>vicerpf script</code> turns one into readable text.</p>
+<div class="table-box"><table>
+<thead>
+<tr>
+<th>What</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The bunker's script</td>
+<td><code>91adbbd4a79baa2d.zscript</code></td>
+</tr>
+<tr>
+<td>The mission that adds the bodies</td>
+<td><code>4f39e934537044e7.zscript</code>. It saves them under the number <code>-956071421</code>: 1 is Merle, 2 is Jason, 4 is Lucia, 8 is the double of CantCloneThis89</td>
+</tr>
+<tr>
+<td>The ritual rule about Merle</td>
+<td><code>99d8d305ad6f32fc.zscript</code>, function <code>f_1cec7</code></td>
+</tr>
+<tr>
+<td>Where the bodies lie</td>
+<td><code>pack/story000/story000_script.rpf/0f31641f422ecb7c.rpf/3cd36a8bd03cfc13.zmt</code></td>
+</tr>
+<tr>
+<td>The body in the bunker</td>
+<td>the outfit file <code>e5078fb0d002b206.zkit</code></td>
+</tr>
+<tr>
+<td>CantCloneThis89</td>
+<td>the outfit file <code>731e24246c145492.zkit</code>. <code>fc9305a984f0837f.zscript</code> puts him in Node's house</td>
+</tr>
+<tr>
+<td>The head both share</td>
+<td><code>head_mr1_cau_194_m_full</code></td>
+</tr>
+<tr>
+<td>The old doubles</td>
+<td><code>18bd18d050f7a220.zscript</code>. Their outfits are <code>b4dd40f6eed09579.zkit</code> (Jason) and <code>fc355568aede03d3.zkit</code> (Lucia)</td>
+</tr>
+<tr>
+<td>The PC screen</td>
+<td><code>data/ttdb/props/ttdb_props_2_3.ttpf/be43fa9187f5b5be</code></td>
+</tr>
+<tr>
+<td>The whiteboard and the lab reports</td>
+<td>the model <code>vk01_sbs_3_gfa_basement_branding_01</code></td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-box"><table>
+<thead>
+<tr>
+<th>Value</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>0xFEEAC46A</code></td>
+<td>&quot;noflushercorpse&quot;, the clothes of the body in the bunker</td>
+</tr>
+<tr>
+<td><code>0x68C195AD</code></td>
+<td>&quot;noflusher&quot;, the clothes of the dead man in Node's house</td>
+</tr>
+<tr>
+<td><code>0x5EB03C5D</code></td>
+<td>&quot;drmerleflushed&quot;</td>
+</tr>
+<tr>
+<td><code>0x069F5891</code></td>
+<td>&quot;jasonflushed&quot;</td>
+</tr>
+<tr>
+<td><code>0xC51207FC</code></td>
+<td>&quot;luciaflushed&quot;</td>
+</tr>
+<tr>
+<td><code>0x7F984AAB</code></td>
+<td>&quot;ie_vrbow_doppelganger_male&quot;</td>
+</tr>
+<tr>
+<td><code>0xA26DA24A</code></td>
+<td>&quot;ie_vrbow_doppelganger_female&quot;</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-endings-and-the-story-flow">The endings and the story flow</h2>
+<p>The story flow is <code>pack/story000/story000.rpf/98b264c880a63667.rpf/a47ff4c987bc8103.zmt</code>. <code>vicerpf convert</code> turns it into text. Each step lists the steps that come after it, and the ones it switches off.</p>
+<div class="table-box"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>4146721830</code></td>
+<td>Protective Custody. It has two exits: Méndez killed, or his deal taken</td>
+</tr>
+<tr>
+<td><code>2037980368</code> and <code>896105170</code></td>
+<td>The End of the Road after killing Méndez, and after his deal</td>
+</tr>
+<tr>
+<td><code>2431908121</code> and <code>1777458888</code></td>
+<td>The credits for each</td>
+</tr>
+<tr>
+<td><code>2560084118</code></td>
+<td>The return to Abe's office</td>
+</tr>
+<tr>
+<td><code>1997251617</code></td>
+<td>Jason's first car</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-box"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>6d030149752df07c.zscript</code></td>
+<td>The finale. The choices are in function <code>f_eb16</code></td>
+</tr>
+<tr>
+<td><code>e1d6064c9f5ee05e.zscript</code></td>
+<td>The credits. It picks Cal's scene or the swamp</td>
+</tr>
+<tr>
+<td><code>ea93a06b749bc006.zscript</code></td>
+<td>The scene in Abe's office</td>
+</tr>
+<tr>
+<td><code>047e6e6147fa3186.zscript</code></td>
+<td>The reset. Look for <code>264258700</code>, which is &quot;endstory000&quot;</td>
+</tr>
+<tr>
+<td><code>ea3079210583def2.zscript</code></td>
+<td>Jason's first car</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-box"><table>
+<thead>
+<tr>
+<th>Value</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>_0x6FD083FFCF8D1155</code></td>
+<td>Criminal profile: 2 is Psycho, 4 Violent, 5 Hardened, 7 Professional</td>
+</tr>
+<tr>
+<td><code>_0xD91F18C8268DCF73</code></td>
+<td>The relationship is at Breakdown</td>
+</tr>
+<tr>
+<td><code>0x50356A07</code></td>
+<td>Family Savings reached $2,000,000</td>
+</tr>
+<tr>
+<td><code>bil_pent_outro_001</code> to <code>016</code></td>
+<td>The endings. 13 and 14 don't exist</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two rules help when you follow the steps. A step of type <code>0d6aac8c</code> waits for all the steps before it. One of type <code>c9ad8ffd</code> waits for as many as its field <code>0xCED85689</code> says.</p>
+<h2 id="the-ringing-phones">The ringing phones</h2>
+<p><code>vicerpf convert</code> also turns the sound settings into text: <code>audio.rpf/224809cfb0444ed7.rpf/1f59393d72ae05bb</code>. Follow the <code>uses</code> lines from one item to the next:</p>
+<div class="table-box"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>0x28FB5F1B</code>, <code>0x109FFF97</code>, <code>0xFE695B2A</code></td>
+<td>The three places the ring comes from. Position and size are four numbers from byte 40</td>
+</tr>
+<tr>
+<td><code>0xA352A81A</code></td>
+<td>The group all three share</td>
+</tr>
+<tr>
+<td><code>0xA26FB14D</code></td>
+<td>The rule: distances at byte 60 and 64, hours in minutes at byte 68 and 70, pause at byte 76</td>
+</tr>
+</tbody>
+</table></div>
+
+<p class="next-page"><span>Back to</span> <a href="../">Home</a></p>
+</article>
+<nav class="toc" aria-labelledby="toc-title"><p id="toc-title">On this page</p><ul><li><a href="#the-easy-way">The easy way</a></li><li><a href="#with-vicerpf">With vicerpf</a></li><li><a href="#what-to-look-for-in-the-text">What to look for in the text</a></li><li><a href="#other-files">Other files</a></li><li><a href="#project-remus">Project Remus</a></li><li><a href="#the-endings-and-the-story-flow">The endings and the story flow</a></li><li><a href="#the-ringing-phones">The ringing phones</a></li></ul></nav>
+</main>
+<footer class="site-footer">
+<p>This is an unofficial fan project. It isn't connected to Rockstar Games or Take-Two Interactive. The game, its characters and the pictures from it belong to them.</p>
+<p><a href="https://github.com/emilanderss0n/gta6-ctzn">This site on GitHub</a></p>
+</footer>
+</body>
+</html>
