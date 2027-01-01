@@ -1,4 +1,4 @@
-[Home](../README.md) · [Members](members.md) · [The slides](slides.md) · **Places** · [Alphabet](alphabet.md) · [Clones and meteorites](clones-and-meteorites.md) · [Other finds](other-finds.md) · [Check it yourself](check-it-yourself.md)
+[Home](../README.md) · [Members](members.md) · [The slides](slides.md) · **Places** · [Alphabet](alphabet.md) · [Clones and meteorites](clones-and-meteorites.md) · [Hard drive video](hard-drive-video.md) · [Other finds](other-finds.md) · [Check it yourself](check-it-yourself.md)
 
 # Places
 

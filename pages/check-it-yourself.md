@@ -1,4 +1,4 @@
-[Home](../README.md) · [Members](members.md) · [The slides](slides.md) · [Places](places.md) · [Alphabet](alphabet.md) · [Clones and meteorites](clones-and-meteorites.md) · [Other finds](other-finds.md) · **Check it yourself**
+[Home](../README.md) · [Members](members.md) · [The slides](slides.md) · [Places](places.md) · [Alphabet](alphabet.md) · [Clones and meteorites](clones-and-meteorites.md) · [Hard drive video](hard-drive-video.md) · [Other finds](other-finds.md) · **Check it yourself**
 
 # Check it yourself
 
@@ -24,6 +24,7 @@ vicerpf convert "GAME/packs.rpf/packs/base/data/character_kits_streamed.rpf/fa11
 | Dante Fresh | `ff4643a0ddd8fa46.zkit` |
 | Donatello Lambrini | `9fc8a0398122a316.zkit` |
 | Camila Fuentes | `ebc26226a6ac6c9e.zkit` |
+| The President | `8a44009e1f112be0.zkit` |
 
 The file name is the name64 hash of the character, for example `vicerpf hash name64 cs_gil_reynolds`.
 
@@ -49,6 +50,9 @@ All of these are joaat hashes of the lowercase word.
 | What | Where |
 |---|---|
 | The film on the projector | `pack/story000_restofworld/story000_restofworld.rpf/movies/cutscene_exclusive/puzzth_projector.bk2` |
+| The hard drive video | `pack/story000/story000.rpf/movies/cutscene_exclusive/air_drone_ext_bnk1_01.bk2` to `03` |
+| The screen at the end | `bil_pent_bnk_friend_files_01.bk2` to `04`, in the same folder |
+| The cutscenes | `pack/story000/story000.rpf/anim/cinematic/animscene/` |
 | The screens and phone photos | `data/ttdb/ui/ttdb_ui.ttpf` |
 | The gas station | the model `nb_tpk_04_gas` |
 | Kenton's shop | the models that start with `ky32b_cha1b` |

@@ -12,9 +12,10 @@ A cult in Grand Theft Auto VI meets at Lake Tallaloko, wears long-eared masks an
 
 - **Six characters own the cult's mask:** Andrew Node, Gil Reynolds, Giorgio Gallo, Dante Fresh, Donatello Lambrini and Senator Camila Fuentes. No other character file has it. [See the members](pages/members.md)
 - **The projector in the ritual room tells one man's story** in 14 slides, from a gas station to a knife in his chest. [See the slides](pages/slides.md)
-- **Three members are probably on those slides** with or without a mask: Giorgio, Lambrini and Gil. [See the matches](pages/slides.md#who-is-who)
+- **Four members are probably on those slides:** Node, Giorgio, Lambrini and Gil. [See the matches](pages/slides.md#who-is-who)
 - **The cult has its own alphabet.** Only K, Q and X are still missing. [See the alphabet](pages/alphabet.md)
 - **Node makes clones, and Zanda Burg orders copies of themself.** Burg also hunts for a meteorite to live longer. [See the chat](pages/clones-and-meteorites.md)
+- **The man in Camila's blackmail video is probably the President.** [See the video](pages/hard-drive-video.md)
 
 ## Pages
 
@@ -25,6 +26,7 @@ A cult in Grand Theft Auto VI meets at Lake Tallaloko, wears long-eared masks an
 | [Places](pages/places.md) | The ritual room, the gas station from slide 1 and a map |
 | [Alphabet](pages/alphabet.md) | The letters so far and where they come from |
 | [Clones and meteorites](pages/clones-and-meteorites.md) | Node's computer, Burg's labs and Kenton |
+| [Hard drive video](pages/hard-drive-video.md) | Camila's blackmail video, the President and what Cal may see at the end |
 | [Other finds](pages/other-finds.md) | Two hidden Morse messages and Scarlet Sun |
 | [Check it yourself](pages/check-it-yourself.md) | The files and ids behind each find |
 

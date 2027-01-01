@@ -486,6 +486,7 @@ const rows = [
 	] },
 	{ id: "node", kind: "is-mask", row: 4, column: 3, title: "Andrew Node", role: "Tech and sewage billionaire", shared: true, facts: [
 		["Tie to the group", "The chat is on his computer, and he owns the mask, the robe and the red jacket."],
+		["On the slides", "Best match for the man with the straw hat and the round glasses at the pool, slide 5. His glasses and face are the same in a phone post about him."],
 		["What he brings", "Clones. A list on his computer shows 20 copies: 4 complete, 5 incomplete, 11 failed."],
 		["Is he the leader?", "A news story says the No Flushers believe in a group of officials and business leaders \"led by tech titan Andrew Node\". No file proves it."],
 		["Where", "His house on Starfish Island, 813, 439, 4"]
@@ -496,14 +497,15 @@ const rows = [
 		["How sure", "It's one angry post, but the outfits back it up: both own the cult's mask."]
 	] },
 	{ id: "camila", kind: "is-mask", row: 4, column: 4, title: "Camila Fuentes", role: "Senator of Leonida, former pop star", facts: [
-		["Tie to the group", "Her file has the same kind of mask with a black robe, and with a suit. It names a simpler long-eared model than the one on the slides."],
+		["Tie to the group", "Her file has the same kind of mask with a black robe, and with a red blazer. It names a simpler long-eared model than the one on the slides."],
 		["What she brings", "Political power. She can call off the police."],
 		["How sure", "The outfits are in the files."]
 	] },
-	{ tie: ["camila", "giorgio"], column: 4, title: "Giorgio blackmails Camila", facts: [
-		["With what", "The hard drive from the bag Jason and Lucia took. It has footage of her on it."],
+	{ tie: ["camila", "giorgio"], column: 4, title: "Giorgio blackmails Camila", picture: "images/hard-drive-video.jpg", facts: [
+		["With what", "A video on the hard drive from the bag Jason and Lucia took. It shows her in an office with a man in a navy suit who puts his hands on her shoulders."],
+		["Who is he?", "Probably the President. The game has a character file for him, and his only full outfit is the same: navy suit, white shirt, tie and a gold ring. His face never shows."],
 		["What he wants", "She has to let him run a giant cocaine smuggling operation. Later he also has her stop the police search for Jason and Lucia."],
-		["How sure", "It's in the game's own mission summaries."]
+		["How sure", "The blackmail is in the game's own mission summaries. That the man is the President is my reading."]
 	] },
 	{ id: "giorgio", kind: "is-mask", row: 4, column: 5, title: "Giorgio Gallo", role: "Shipping boss, owner of Bilgeco", now: "Presumed dead", facts: [
 		["Tie to the group", outfits],
@@ -537,7 +539,7 @@ const rows = [
 	{ id: "bed", kind: "is-guest", row: 6, column: 2, title: "His bedroom", role: "Spied on through the blinds", slide: [1, 0], facts: [["Where", "Not found yet. It looks like a trailer or an RV."]] },
 	{ id: "diner", kind: "is-guest", row: 6, column: 3, title: "Diner", role: "A blonde woman gets close", slide: [2, 0], facts: [["What it looks like", "She is the bait. The same woman seems to be next to him on the following slide. That's my reading."]] },
 	{ id: "club", kind: "is-guest", row: 6, column: 4, title: "Clubhouse", role: "Welcomed like a friend", slide: [3, 0], facts: [["Who is there", "The man with open arms on the stairs looks like Donatello Lambrini."], ["Where", "The sign says Tallaloko Clubhouse. I haven't found its position."]] },
-	{ id: "weekend", kind: "is-guest", row: 6, column: 5, title: "The weekend", role: "Pool, boat, guns and drinks", slide: [2, 1], facts: [["Slides", "5 to 9. He spends time with the rich and looks happy."], ["Who is there", "The man in the red shirt looks like Giorgio Gallo. He's also on slide 9, with gold teeth."]] },
+	{ id: "weekend", kind: "is-guest", row: 6, column: 5, title: "The weekend", role: "Pool, boat, guns and drinks", slide: [2, 1], facts: [["Slides", "5 to 9. He spends time with the rich and looks happy."], ["Who is there", "The man with the straw hat on slide 5 looks like Andrew Node. The man in the red shirt looks like Giorgio Gallo. He's also on slide 9, with gold teeth."]] },
 	{ id: "party", kind: "is-guest", row: 6, column: 6, title: "House party", role: "The masks come out", slide: [1, 2], facts: [["What links it to the members", "The long-eared masks and red jackets here are the same ones the six members own."]] },
 	{ id: "fire", kind: "is-guest", row: 6, column: 7, title: "Bonfire", role: "He dances between them", slide: [2, 2], facts: [["Slides", "11. He's in his underwear, and everyone else around the fire wears a mask."]] },
 	{ id: "ritual", kind: "is-guest", row: 6, column: 8, title: "The ritual", role: "A knife in his chest", end: true, picture: "images/ritual-knife-slide.jpg", facts: [

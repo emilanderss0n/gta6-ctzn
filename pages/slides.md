@@ -1,4 +1,4 @@
-[Home](../README.md) · [Members](members.md) · **The slides** · [Places](places.md) · [Alphabet](alphabet.md) · [Clones and meteorites](clones-and-meteorites.md) · [Other finds](other-finds.md) · [Check it yourself](check-it-yourself.md)
+[Home](../README.md) · [Members](members.md) · **The slides** · [Places](places.md) · [Alphabet](alphabet.md) · [Clones and meteorites](clones-and-meteorites.md) · [Hard drive video](hard-drive-video.md) · [Other finds](other-finds.md) · [Check it yourself](check-it-yourself.md)
 
 # The slides
 
@@ -36,7 +36,7 @@ The projector in the ritual room plays a 35.5 second film with 14 slides about o
 
 ## Who is who
 
-The outfit files list clothes, hair and jewelry, so they can be compared with the men on the slides. All of these are **likely**, not proven. Other players had already named Giorgio and Camila as faces on the slides.
+The outfit files list clothes, hair and jewelry, so they can be compared with the men on the slides. All of these are **likely**, not proven. Other players had already named Giorgio and Camila as faces on the slides. I haven't found a match for Dante or Camila yet.
 
 ![The men on the slides next to the members](../images/who-is-who.jpg)
 
@@ -44,6 +44,7 @@ The outfit files list clothes, hair and jewelry, so they can be compared with th
 |---|---|---|
 | 9, man on the left | **Giorgio Gallo** | Gold teeth, swept-back hair, gold patterned shirt and a gold signet ring. He has gold teeth in almost every outfit |
 | 7, man in the red shirt | **Giorgio Gallo** | Looks like the same man as on slide 9 |
+| 5, man with the straw hat | **Andrew Node** | Same round glasses, long face and nose as in a phone post about him |
 | 4, man with open arms | **Donatello Lambrini** | He has an outfit with the same dark cap and gray jacket |
 | 10, man with the cigar | **Gil Reynolds** | Straight gray-brown hair and a gold chain bracelet with the red jacket |
 | 14, man over the body | **Gil Reynolds** | Heavy build, hairy chest and a gold chain. Of the five men, only Gil and Dante wear a chain necklace with the robe |

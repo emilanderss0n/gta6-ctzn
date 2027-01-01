@@ -1,4 +1,4 @@
-[Home](../README.md) · [Members](members.md) · [The slides](slides.md) · [Places](places.md) · [Alphabet](alphabet.md) · **Clones and meteorites** · [Other finds](other-finds.md) · [Check it yourself](check-it-yourself.md)
+[Home](../README.md) · [Members](members.md) · [The slides](slides.md) · [Places](places.md) · [Alphabet](alphabet.md) · **Clones and meteorites** · [Hard drive video](hard-drive-video.md) · [Other finds](other-finds.md) · [Check it yourself](check-it-yourself.md)
 
 # Clones and meteorites
 
@@ -46,4 +46,4 @@ Kenton Rees runs Island Dreams in Key Lento, -2028, -5712, 3.
 
 ---
 
-**Next:** [Other finds](other-finds.md)
+**Next:** [Hard drive video](hard-drive-video.md)
