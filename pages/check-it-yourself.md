@@ -34,7 +34,7 @@ The file name is the name64 hash of the character, for example `vicerpf hash nam
 |---|---|
 | `0xE6F1F4E4` | The tag "masquerade". **Only these six files have it** |
 | `0xAA25D3FE` | "facemask". Other characters have this too, for tactical masks |
-| `0x2B932451` | The model `masksnovelty_fr1_048`, in Camila's file |
+| `0x2B932451` | The label `masksnovelty_fr1_048`, in Camila's file. It's only a label: the mask the file uses is `masksmasquerade_fr1_011` |
 | `0x1B64B98F` | A robe. Black in these outfits, white for some others |
 | `0xD0F9A71F` | A suit jacket. Red in these outfits |
 
@@ -42,8 +42,16 @@ All of these are joaat hashes of the lowercase word.
 
 | Mask model | What it is |
 |---|---|
-| `masksmasquerade_mr1_011_fc_un_full` | The long-eared mask with a strap, like on the slides |
-| `masksnovelty_fr1_048_fc_un_full` | A simpler long-eared mask with an elastic band |
+| `masksmasquerade_mr1_011_fc_un_full` | The cult's mask, like on the slides. Used by the five men |
+| `masksmasquerade_fr1_011_fc_un_full` | The same mask made for a woman. Used by Camila |
+| `masksnovelty_mr1_048_fc_un_full` | A plain rabbit mask with an elastic band. Used by one unnamed man in `840523a8d5e06b7f.zkit` |
+| `masksnovelty_fr1_048_fc_un_full` | The plain one made for a woman. No character uses it |
+
+To see which character files use a mask, build the index once with `vicerpf refs "GAME" build`, which takes a few minutes. Then run:
+
+```
+vicerpf refs "GAME" masksmasquerade_mr1_011_fc_un_full
+```
 
 ## Other files
 

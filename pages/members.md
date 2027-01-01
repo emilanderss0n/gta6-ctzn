@@ -4,7 +4,7 @@
 
 ## The six with the mask
 
-Every character in the game has a file with all their outfits. I first suspected Gil Reynolds because of his outfits, so all 2,715 files were searched for a mask with the tag "masquerade". Only six characters have one. **(Proven)**
+Every character in the game has a file with all their outfits. I first suspected Gil Reynolds because of his outfits, so all 2,715 files were searched for a mask with the tag "masquerade". Only six characters have one. Looking up which files use the mask itself gives the same six. **(Proven)**
 
 | Member | Who they are | What happens to them |
 |---|---|---|
@@ -26,9 +26,15 @@ Each of them has the same two outfits:
 
 ## Is it the same mask?
 
-- The game has two long-eared rabbit masks. The one in the picture is called "masquerade" and has a strap, like the ones on the slides.
-- The files of the five men say "masquerade" and red, but don't name the model. Red fits the strap on the slides. **(Likely)**
-- Camila's file says "masquerade" too, but names the other rabbit mask, a simpler one with an elastic band. **(Proven)**
+Yes, all six have the same one. **(Proven)**
+
+![The cult's mask, Camila's version and the plain rabbit mask](../images/mask-models.jpg)
+
+- **The five men** have the mask with the strap, like the ones on the slides.
+- **Camila** has the same mask in a version made for a woman, with thin engraved lines.
+- **The plain rabbit mask** on the right is a different one, with an elastic band. Only one unnamed man has it, in a large crowd file, with shorts and a black top. He has no robe and no red jacket, and nothing found so far ties him to the cult.
+
+*Corrected: this page used to say that Camila has the plain mask. Her file has a label with that name, but the mask it uses is the cult's.*
 
 ## The group chat
 
