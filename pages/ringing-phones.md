@@ -1,4 +1,4 @@
-[Home](../README.md) · [Members](members.md) · [The slides](slides.md) · [Places](places.md) · [Alphabet](alphabet.md) · [Clones and meteorites](clones-and-meteorites.md) · [Hard drive video](hard-drive-video.md) · **Ringing phones** · [Other finds](other-finds.md) · [Check it yourself](check-it-yourself.md)
+[Home](../README.md) · [Members](members.md) · [Slides](slides.md) · [Places](places.md) · [Alphabet](alphabet.md) · [Clones](clones-and-meteorites.md) · [Hard drive video](hard-drive-video.md) · [**Other mysteries**](other-finds.md) · [Check it yourself](check-it-yourself.md)
 
 # The ringing phones on Mount Kalaga
 
@@ -55,4 +55,4 @@ Did you try one of these? [Tell me what happened](https://github.com/emilanderss
 
 ---
 
-**Next:** [Other finds](other-finds.md)
+**Next:** [Check it yourself](check-it-yourself.md)

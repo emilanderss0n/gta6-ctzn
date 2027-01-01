@@ -1,4 +1,4 @@
-[Home](../README.md) · [Members](members.md) · [The slides](slides.md) · **Places** · [Alphabet](alphabet.md) · [Clones and meteorites](clones-and-meteorites.md) · [Hard drive video](hard-drive-video.md) · [Ringing phones](ringing-phones.md) · [Other finds](other-finds.md) · [Check it yourself](check-it-yourself.md)
+[Home](../README.md) · [Members](members.md) · [Slides](slides.md) · **Places** · [Alphabet](alphabet.md) · [Clones](clones-and-meteorites.md) · [Hard drive video](hard-drive-video.md) · [Other mysteries](other-finds.md) · [Check it yourself](check-it-yourself.md)
 
 # Places
 
@@ -29,6 +29,16 @@ It's the old station near the lake, about 630 m east of the cabin. **(Proven)**
 
 - The building has every sign from the slide: Atomic, Kinetline, Halt, Pure Lube, Cold Drinks and Redwood.
 - The things outside stand in the same order: buckets, the blue oil rack, the postcard rack, then the door.
+
+## Scarlet Sun at the gas station
+
+The psychic Scarlet Sun has three places for her aura reading stand. One of them is at this gas station. **(Proven)** That may be a coincidence.
+
+| Stand | Position |
+|---|---|
+| Atomic gas station | -1242, 7034, 29 |
+| Grayson | -5676, 6805, 7 |
+| North shore | -1891, 7931, 2 |
 
 ## The cat house
 

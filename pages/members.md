@@ -1,4 +1,4 @@
-[Home](../README.md) · **Members** · [The slides](slides.md) · [Places](places.md) · [Alphabet](alphabet.md) · [Clones and meteorites](clones-and-meteorites.md) · [Hard drive video](hard-drive-video.md) · [Ringing phones](ringing-phones.md) · [Other finds](other-finds.md) · [Check it yourself](check-it-yourself.md)
+[Home](../README.md) · **Members** · [Slides](slides.md) · [Places](places.md) · [Alphabet](alphabet.md) · [Clones](clones-and-meteorites.md) · [Hard drive video](hard-drive-video.md) · [Other mysteries](other-finds.md) · [Check it yourself](check-it-yourself.md)
 
 # Members
 
@@ -56,7 +56,7 @@ No file says. One news story mentions that the No Flushers believe in a group le
 | **The blonde woman** | Meets the guest at the diner. Probably the bait | Likely |
 | **"Initiate"** | Asks Node how they will know when it's time. A new member, or the next victim | Guess |
 | **Benji** | Burg's contact in the media | Proven, first name only |
-| **@alphabajones** | Posts the cult's riddle under three phone posts | Proven |
+| **@alphabajones** | Posts [the cult's riddle](alphabet.md#the-riddle-sits-under-three-posts) under three phone posts | Proven |
 | **Kenton Rees** | Sells meteorites. [Maybe to them](clones-and-meteorites.md#is-kenton-part-of-it) | Guess |
 
 ## People who got close

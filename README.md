@@ -8,29 +8,27 @@ A cult in Grand Theft Auto VI meets at Lake Tallaloko, wears long-eared masks an
 
 **[Open the clickable graph](https://emilanderss0n.github.io/gta6-ctzn/)** and click any dot to see the proof.
 
-## The short version
+## The cult
 
-- **Six characters own the cult's mask:** Andrew Node, Gil Reynolds, Giorgio Gallo, Dante Fresh, Donatello Lambrini and Senator Camila Fuentes. No other character file has it. [See the members](pages/members.md)
-- **The projector in the ritual room tells one man's story** in 14 slides, from a gas station to a knife in his chest. [See the slides](pages/slides.md)
-- **Four members are probably on those slides:** Node, Giorgio, Lambrini and Gil. [See the matches](pages/slides.md#who-is-who)
-- **The cult has its own alphabet.** Only K, Q and X are still missing. [See the alphabet](pages/alphabet.md)
-- **Node makes clones, and Zanda Burg orders copies of themself.** Burg also hunts for a meteorite to live longer. [See the chat](pages/clones-and-meteorites.md)
-- **The man in Camila's blackmail video is probably the President.** [See the video](pages/hard-drive-video.md)
-- **The ringing phones on Mount Kalaga** can ring all day, and the sound comes from a spot next to the phone. They don't seem to belong to the cult. [See the map](pages/ringing-phones.md)
-
-## Pages
-
-| Page | What's in it |
+| Page | What you find there |
 |---|---|
-| [Members](pages/members.md) | The six with the mask, the group chat and the people around them |
-| [The slides](pages/slides.md) | All 14 slides and who is probably on them |
-| [Places](pages/places.md) | The ritual room, the gas station from slide 1 and a map |
-| [Alphabet](pages/alphabet.md) | The letters so far and where they come from |
-| [Clones and meteorites](pages/clones-and-meteorites.md) | Node's computer, Burg's labs and Kenton |
-| [Hard drive video](pages/hard-drive-video.md) | Camila's blackmail video, the President and what Cal may see at the end |
-| [Ringing phones](pages/ringing-phones.md) | The three payphones on Mount Kalaga, a map and when they ring |
-| [Other finds](pages/other-finds.md) | Two hidden Morse messages and Scarlet Sun |
-| [Check it yourself](pages/check-it-yourself.md) | The files and ids behind each find |
+| **[Members](pages/members.md)** | Six characters own the cult's mask: Andrew Node, Gil Reynolds, Giorgio Gallo, Dante Fresh, Donatello Lambrini and Senator Camila Fuentes. No other character file has it. Also: the group chat and the people who got close |
+| **[The slides](pages/slides.md)** | The projector in the ritual room tells one man's story in 14 slides, from a gas station to a knife in his chest. [Four members are probably on them](pages/slides.md#who-is-who): Node, Giorgio, Lambrini and Gil |
+| **[Places](pages/places.md)** | The ritual room with its code, the gas station from slide 1 and a map |
+| **[Alphabet](pages/alphabet.md)** | The cult's own letters and its riddle. Only K, Q and X are still missing |
+| **[Clones and meteorites](pages/clones-and-meteorites.md)** | Node makes clones, and Zanda Burg orders copies of themself. Burg also hunts for a meteorite to live longer. Also: is Kenton part of it? |
+| **[Hard drive video](pages/hard-drive-video.md)** | The man in Camila's blackmail video is probably the President. Also: what Cal may see at the end |
+
+## Other mysteries
+
+These don't seem to belong to the cult.
+
+| Page | What you find there |
+|---|---|
+| **[Ringing phones](pages/ringing-phones.md)** | The three payphones on Mount Kalaga can ring all day, and the sound comes from a spot next to the phone. With a map |
+| **[Hidden Morse messages](pages/other-finds.md#two-hidden-morse-messages)** | Two scenes send a message in Morse code: "DIE" and "Probe me!" |
+
+Want to see the proof in your own game? [Check it yourself](pages/check-it-yourself.md) lists the files and ids behind each find.
 
 ## How sure is it?
 

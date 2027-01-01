@@ -1,4 +1,4 @@
-[Home](../README.md) · [Members](members.md) · [The slides](slides.md) · [Places](places.md) · **Alphabet** · [Clones and meteorites](clones-and-meteorites.md) · [Hard drive video](hard-drive-video.md) · [Ringing phones](ringing-phones.md) · [Other finds](other-finds.md) · [Check it yourself](check-it-yourself.md)
+[Home](../README.md) · [Members](members.md) · [Slides](slides.md) · [Places](places.md) · **Alphabet** · [Clones](clones-and-meteorites.md) · [Hard drive video](hard-drive-video.md) · [Other mysteries](other-finds.md) · [Check it yourself](check-it-yourself.md)
 
 # Alphabet
 
@@ -18,6 +18,16 @@ The cult writes with its own signs. The key to the letters A to J is in Marcus F
 | L, V, W | Signs on the cabins at the resort ([Hunters Journal](https://hunters-journal-edc30f.gitlab.io/)) | Likely |
 | U, Y | The OLYMPUS MONS sign on Dalton Island ([Hunters Journal](https://hunters-journal-edc30f.gitlab.io/)) | Guess |
 | **K, Q, X** | **Not found yet** | |
+
+## The riddle sits under three posts
+
+The account `@alphabajones` comments with the same four lines that [Node sends to "Initiate"](clones-and-meteorites.md#nodes-computer). It does so under three phone posts and no others: **(Proven)**
+
+1. a visitor at the abandoned amphitheater
+2. the map of the ley lines under Lake Tallaloko
+3. the news that Node clones people
+
+The riddle leads to the code of the ritual room.
 
 ## The floor circle
 

@@ -1,4 +1,4 @@
-[Home](../README.md) · [Members](members.md) · [The slides](slides.md) · [Places](places.md) · [Alphabet](alphabet.md) · [Clones and meteorites](clones-and-meteorites.md) · **Hard drive video** · [Ringing phones](ringing-phones.md) · [Other finds](other-finds.md) · [Check it yourself](check-it-yourself.md)
+[Home](../README.md) · [Members](members.md) · [Slides](slides.md) · [Places](places.md) · [Alphabet](alphabet.md) · [Clones](clones-and-meteorites.md) · **Hard drive video** · [Other mysteries](other-finds.md) · [Check it yourself](check-it-yourself.md)
 
 # Hard drive video
 
@@ -40,4 +40,4 @@ It doesn't look like it. There's no mask, robe or sign in it, and the President 
 
 ---
 
-**Next:** [Ringing phones](ringing-phones.md)
+**Next:** [Other mysteries](other-finds.md)
