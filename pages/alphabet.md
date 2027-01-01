@@ -1,4 +1,4 @@
-[Home](../README.md) · [Members](members.md) · [Slides](slides.md) · [Places](places.md) · **Alphabet** · [Clones](clones-and-meteorites.md) · [Hard drive video](hard-drive-video.md) · [Other mysteries](other-finds.md) · [Check it yourself](check-it-yourself.md)
+[Home](../README.md) · [Members](members.md) · [Slides](slides.md) · [Places](places.md) · **Alphabet** · [Clones](clones.md) · [Meteorites](meteorites.md) · [Hard drive video](hard-drive-video.md) · [Other mysteries](other-finds.md) · [Check it yourself](check-it-yourself.md)
 
 # Alphabet
 
@@ -21,7 +21,7 @@ The cult writes with its own signs. The key to the letters A to J is in Marcus F
 
 ## The riddle sits under three posts
 
-The account `@alphabajones` comments with the same four lines that [Node sends to "Initiate"](clones-and-meteorites.md#nodes-computer). It does so under three phone posts and no others: **(Proven)**
+The account `@alphabajones` comments with the same four lines that [Node sends to "Initiate"](clones.md#nodes-computer). It does so under three phone posts and no others: **(Proven)**
 
 1. a visitor at the abandoned amphitheater
 2. the map of the ley lines under Lake Tallaloko
@@ -47,4 +47,4 @@ The cabins and buildings at the resort have their initials on them in this alpha
 
 ---
 
-**Next:** [Clones and meteorites](clones-and-meteorites.md)
+**Next:** [Clones](clones.md)

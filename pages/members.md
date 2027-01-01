@@ -1,4 +1,4 @@
-[Home](../README.md) · **Members** · [Slides](slides.md) · [Places](places.md) · [Alphabet](alphabet.md) · [Clones](clones-and-meteorites.md) · [Hard drive video](hard-drive-video.md) · [Other mysteries](other-finds.md) · [Check it yourself](check-it-yourself.md)
+[Home](../README.md) · **Members** · [Slides](slides.md) · [Places](places.md) · [Alphabet](alphabet.md) · [Clones](clones.md) · [Meteorites](meteorites.md) · [Hard drive video](hard-drive-video.md) · [Other mysteries](other-finds.md) · [Check it yourself](check-it-yourself.md)
 
 # Members
 
@@ -37,7 +37,7 @@ Node's computer has a chat called **TALLALOKO LOVERS** with 5 members. Only Node
 - The other three have no names. They could be any of the mask owners. **(Guess)**
 - There is no outfit file under Zanda Burg's name, so Burg has no known mask.
 
-[See the chat](clones-and-meteorites.md#nodes-computer)
+[See the chat](clones.md#nodes-computer)
 
 ## Ties between members
 
@@ -57,7 +57,7 @@ No file says. One news story mentions that the No Flushers believe in a group le
 | **"Initiate"** | Asks Node how they will know when it's time. A new member, or the next victim | Guess |
 | **Benji** | Burg's contact in the media | Proven, first name only |
 | **@alphabajones** | Posts [the cult's riddle](alphabet.md#the-riddle-sits-under-three-posts) under three phone posts | Proven |
-| **Kenton Rees** | Sells meteorites. [Maybe to them](clones-and-meteorites.md#is-kenton-part-of-it) | Guess |
+| **Kenton Rees** | Sells meteorites. [Maybe to them](meteorites.md#is-kenton-part-of-it) | Guess |
 
 ## People who got close
 
