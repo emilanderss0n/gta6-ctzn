@@ -16,9 +16,22 @@ Camila films herself in an office with a US flag, puts on lipstick and wipes her
 
 - **His outfit matches.** The game has a character file called `cs_the_president`. His only full outfit is a navy suit, a white dress shirt, a tie and a gold ring.
 - **He's in no live cutscene I could find.** I searched 128 cutscene archives. Karim is in 13 of them, the President in none. So he was probably made for a recording like this one.
-- **It would explain the pardon.** Giorgio promises Jason and Lucia a full Presidential pardon. If the President is in the video, Giorgio has something on him too. **(Guess)**
+- **The pardon is no proof.** Giorgio promises Jason and Lucia a full Presidential pardon, but later he tells Lucia that all of it was a lie. So it doesn't show that he has something on the President. **(Proven)**
 
 Other players had already guessed the President, and one site says Camila calls the man "Big Daddy". ([SVG](https://www.svg.com/2344221/gta-6-post-credits-scene-explained/), [dnyuz](https://dnyuz.com/2026/12/29/what-did-cal-see-at-the-end-of-gta-6-ending-explained/))
+
+## Why does Giorgio turn on Jason and Lucia?
+
+He used them, and then he needed somebody to blame. **(Likely)** The [cutscene lines](https://leonidapedia.wiki/missions/protective-custody) show the order:
+
+1. After the coast guard raid, Giorgio calls Camila. She wants the drive. In return she gets his ships released and calls off the cops.
+2. Jason and Lucia confess all their crimes to the lawyer Abe, in writing, because they believe in the pardon.
+3. Jason delivers the drive. Giorgio keeps a copy on his computer.
+4. He calls the police to the penthouse. His only reason: "Someone has to pay."
+
+Abe says he didn't know, and that the State Department stopped answering him.
+
+**Is he covering for Camila, because both are in the cult? (Guess)** Both have the mask, and she gains from it: the two people who know about her video go to jail. Against it: he blackmails her and keeps a copy behind her back, and no line I've read in these missions mentions the cult.
 
 ## What does Cal see at the end?
 
