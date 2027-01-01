@@ -74,6 +74,7 @@ The scripts are in `pack/story000/story000_script.rpf/6f50e302767e8a04.rpf/`. `v
 | The mission that adds the bodies | `4f39e934537044e7.zscript`. It saves them under the number `-956071421`: 1 is Merle, 2 is Jason, 4 is Lucia, 8 is the stranger |
 | The ritual rule about Merle | `99d8d305ad6f32fc.zscript`, function `f_1cec7` |
 | Where the bodies lie | `pack/story000/story000_script.rpf/0f31641f422ecb7c.rpf/3cd36a8bd03cfc13.zmt` |
+| The old doubles | `18bd18d050f7a220.zscript`. Their outfits are `b4dd40f6eed09579.zkit` (Jason) and `fc355568aede03d3.zkit` (Lucia) |
 | The PC screen | `data/ttdb/props/ttdb_props_2_3.ttpf/be43fa9187f5b5be` |
 | The whiteboard and the lab reports | the model `vk01_sbs_3_gfa_basement_branding_01` |
 
@@ -83,6 +84,8 @@ The scripts are in `pack/story000/story000_script.rpf/6f50e302767e8a04.rpf/`. `v
 | `0x5EB03C5D` | "drmerleflushed" |
 | `0x069F5891` | "jasonflushed" |
 | `0xC51207FC` | "luciaflushed" |
+| `0x7F984AAB` | "ie_vrbow_doppelganger_male" |
+| `0xA26DA24A` | "ie_vrbow_doppelganger_female" |
 
 ## The ringing phones
 

@@ -68,6 +68,22 @@ My reading: yes, after this mission you probably play a copy. **(Guess)**
 
 Lucia can text Merle "I'm not the only clone you know". That's a sarcastic answer after he calls her a clone, so it proves nothing.
 
+## The old doubles: "That's my face!"
+
+![The faces of old Jason and old Lucia](../images/old-doubles.jpg)
+
+*The two faces from the game files, without hair and skin.*
+
+An old version of the character you play can run up to your car, shout that you have their face and attack you. Players report it at the Eager Beaver gas station in Port Gellhorn. ([Leonida Hub](https://leonidahub.org/en/news/where-to-find-old-jason-and-lucia-in-gta-6-the-port-gellhorn-gas-station-how-to-trigger-it-and-what-you-get))
+
+- **Rockstar calls them doppelgangers, not clones.** The event is named `ie_vrbow_doppelganger_male` and `ie_vrbow_doppelganger_female`. **(Proven)**
+- **Their script never checks The Final Flush** or the list of bodies in the bunker. **(Proven)** I can't read every condition for when street events start, so there may be another one.
+- **The gas station isn't in the event's data.** It has no fixed place, so they may show up elsewhere too. **(Likely)**
+
+They fit the clone theme, but nothing ties them to Node or the plant. They're probably a wink at it, and weaker evidence than Merle. **(Guess)**
+
+**You can help:** did you meet your double before you did The Final Flush? Then it doesn't come from the chamber. [Tell me here](https://github.com/emilanderss0n/gta6-ctzn/issues).
+
 ## Still open
 
 - **Zephyr:** the Zephyr Islands, -7244, 5846, have a raw sewage dump right next to them, with pipes at -6955, 5500. It may be the dump they had to move. **(Guess)** A meteorite lies in one of the pipes. ([YouTube](https://www.youtube.com/shorts/NQhxYGmWKu8))
