@@ -64,6 +64,26 @@ All of these are joaat hashes of the lowercase word.
 | The framed tower photo | `int_off_1_watchtower_mystry_frame` and `int_trl_2_gfa_watchtower_mystry_frame` |
 | The bell of the phones | `audio.rpf/9ca9d83f6b873310.rpf/1c373cb58eff78a0` |
 
+## Project Remus
+
+The scripts are in `pack/story000/story000_script.rpf/6f50e302767e8a04.rpf/`. `vicerpf script` turns one into readable text.
+
+| What | Where |
+|---|---|
+| The bunker's script | `91adbbd4a79baa2d.zscript` |
+| The mission that adds the bodies | `4f39e934537044e7.zscript`. It saves them under the number `-956071421`: 1 is Merle, 2 is Jason, 4 is Lucia, 8 is the stranger |
+| The ritual rule about Merle | `99d8d305ad6f32fc.zscript`, function `f_1cec7` |
+| Where the bodies lie | `pack/story000/story000_script.rpf/0f31641f422ecb7c.rpf/3cd36a8bd03cfc13.zmt` |
+| The PC screen | `data/ttdb/props/ttdb_props_2_3.ttpf/be43fa9187f5b5be` |
+| The whiteboard and the lab reports | the model `vk01_sbs_3_gfa_basement_branding_01` |
+
+| Value | Meaning |
+|---|---|
+| `0xFEEAC46A` | "noflushercorpse", the stranger's clothes |
+| `0x5EB03C5D` | "drmerleflushed" |
+| `0x069F5891` | "jasonflushed" |
+| `0xC51207FC` | "luciaflushed" |
+
 ## The ringing phones
 
 `vicerpf convert` also turns the sound settings into text: `audio.rpf/224809cfb0444ed7.rpf/1f59393d72ae05bb`. Follow the `uses` lines from one item to the next:

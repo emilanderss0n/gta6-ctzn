@@ -17,6 +17,7 @@ A cult in Grand Theft Auto VI meets at Lake Tallaloko, wears long-eared masks an
 | **[Places](pages/places.md)** | The ritual room with its code, the gas station from slide 1 and a map |
 | **[Alphabet](pages/alphabet.md)** | The cult's own letters and its riddle. Only K, Q and X are still missing |
 | **[Clones and meteorites](pages/clones-and-meteorites.md)** | Node makes clones, and Zanda Burg orders copies of themself. Burg also hunts for a meteorite to live longer, and a [retirement home](pages/clones-and-meteorites.md#the-rock-works-sands-of-time) shows that it works. Also: is Kenton part of it? |
+| **[Project Remus](pages/project-remus.md)** | The Final Flush leaves your own body in the Frampton bunker. Also: the rule that shows the new Dr. Merle isn't human, and what the sewage plant's screen and whiteboard say |
 | **[Hard drive video](pages/hard-drive-video.md)** | The man in Camila's blackmail video is probably the President. Also: what Cal may see at the end |
 
 ## Other mysteries
@@ -46,13 +47,14 @@ Everything was read from game build 1.0.2.1 on December 31, 2026 and January 1, 
 
 ## Help out
 
-Do you know who the man on the slides is, where the Tallaloko Clubhouse stands, what K, Q and X look like, who paints the curse, or what the phones on Mount Kalaga are for? [Open an issue](https://github.com/emilanderss0n/gta6-ctzn/issues).
+Do you know who the man on the slides is, where the Tallaloko Clubhouse stands, what K, Q and X look like, who paints the curse, where Bialke is, or what the phones on Mount Kalaga are for? [Open an issue](https://github.com/emilanderss0n/gta6-ctzn/issues).
 
 ## Credits
 
 - [Hunters Journal](https://hunters-journal-edc30f.gitlab.io/) by r/GTAVIMystery: the letters on the resort cabins and the signs on Dalton Island
 - [VGTimes](https://vgtimes.com/gaming-news/178624-gta-6-player-links-the-citizens-to-a-hidden-vice-city-cult.html): reported the player who first read C.T.Z.N on the knife
 - [LeonidaPedia](https://leonidapedia.wiki/), [GTA Playbook](https://gtaplaybook.com/) and [VGC](https://www.videogameschronicle.com/): background on Grayson and the Leviathan
+- [VGC](https://www.videogameschronicle.com/guide/gta-6-frampton-islands-bunker-code/) and [Digital Nexus](https://digitalnexus.pl/en/gta-6/dr-merle-after-final-flush/): what players saw in the bunker and at NINE1NINE
 - [vicerpf](https://github.com/0x000NULL/vicerpf) and [Plonk Explorer](https://github.com/bamzcode/plonk-explorer): the tools that read the game files
 
 This is an unofficial fan project. It isn't connected to Rockstar Games or Take-Two Interactive. The game, its characters and the pictures from it belong to them.

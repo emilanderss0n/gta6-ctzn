@@ -21,6 +21,12 @@ It stands in his house on Starfish Island, 813, 439, 4. **(Proven)**
 
 The waste water plant writes to Node that "#01079" works out of a storage unit in Ocean Beach. That's the lock-up of CantCloneThis89, who warns everyone about clones. He's probably a clone himself and doesn't know it. **(Likely)**
 
+## The bodies in the bunker
+
+The sewage plant on Gloriana Key calls it **Project Remus**. It leaves bodies in a bunker on the Frampton Islands, including your own character's, and the game stops treating the new Dr. Merle as human. **(Proven)**
+
+**[Read about Project Remus](project-remus.md)**
+
 ## Burg's meteorite
 
 - Burg Industries has five labs on the sea floor. They look for pieces of an ancient meteorite, as part of Burg's plan to live longer. **(Proven)**
@@ -57,4 +63,4 @@ Kenton Rees runs Island Dreams in Key Lento, -2028, -5712, 3.
 
 ---
 
-**Next:** [Hard drive video](hard-drive-video.md)
+**Next:** [Project Remus](project-remus.md)
