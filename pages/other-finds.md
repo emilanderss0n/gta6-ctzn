@@ -1,4 +1,4 @@
-[Home](../README.md) · [Members](members.md) · [Slides](slides.md) · [Places](places.md) · [Alphabet](alphabet.md) · [Clones](clones.md) · [Meteorites](meteorites.md) · [Hard drive video](hard-drive-video.md) · **Other mysteries** · [Check it yourself](check-it-yourself.md)
+[Home](../README.md) · [Members](members.md) · [Slides](slides.md) · [Places](places.md) · [Alphabet](alphabet.md) · [Clones](clones.md) · [Meteorites](meteorites.md) · [Hard drive video](hard-drive-video.md) · [Endings](endings.md) · **Other mysteries** · [Check it yourself](check-it-yourself.md)
 
 # Other mysteries
 

@@ -1,4 +1,4 @@
-[Home](../README.md) · [Members](members.md) · [Slides](slides.md) · [Places](places.md) · [Alphabet](alphabet.md) · [Clones](clones.md) · [Meteorites](meteorites.md) · [Hard drive video](hard-drive-video.md) · [Other mysteries](other-finds.md) · **Check it yourself**
+[Home](../README.md) · [Members](members.md) · [Slides](slides.md) · [Places](places.md) · [Alphabet](alphabet.md) · [Clones](clones.md) · [Meteorites](meteorites.md) · [Hard drive video](hard-drive-video.md) · [Endings](endings.md) · [Other mysteries](other-finds.md) · **Check it yourself**
 
 # Check it yourself
 
@@ -98,6 +98,35 @@ The scripts are in `pack/story000/story000_script.rpf/6f50e302767e8a04.rpf/`. `v
 | `0xC51207FC` | "luciaflushed" |
 | `0x7F984AAB` | "ie_vrbow_doppelganger_male" |
 | `0xA26DA24A` | "ie_vrbow_doppelganger_female" |
+
+## The endings and the story flow
+
+The story flow is `pack/story000/story000.rpf/98b264c880a63667.rpf/a47ff4c987bc8103.zmt`. `vicerpf convert` turns it into text. Each step lists the steps that come after it, and the ones it switches off.
+
+| Step | What it is |
+|---|---|
+| `4146721830` | Protective Custody. It has two exits: Méndez killed, or his deal taken |
+| `2037980368` and `896105170` | The End of the Road after killing Méndez, and after his deal |
+| `2431908121` and `1777458888` | The credits for each |
+| `2560084118` | The return to Abe's office |
+| `1997251617` | Jason's first car |
+
+| Script | What it does |
+|---|---|
+| `6d030149752df07c.zscript` | The finale. The choices are in function `f_eb16` |
+| `e1d6064c9f5ee05e.zscript` | The credits. It picks Cal's scene or the swamp |
+| `ea93a06b749bc006.zscript` | The scene in Abe's office |
+| `047e6e6147fa3186.zscript` | The reset. Look for `264258700`, which is "endstory000" |
+| `ea3079210583def2.zscript` | Jason's first car |
+
+| Value | Meaning |
+|---|---|
+| `_0x6FD083FFCF8D1155` | Criminal profile: 2 is Psycho, 4 Violent, 5 Hardened, 7 Professional |
+| `_0xD91F18C8268DCF73` | The relationship is at Breakdown |
+| `0x50356A07` | Family Savings reached $2,000,000 |
+| `bil_pent_outro_001` to `016` | The endings. 13 and 14 don't exist |
+
+Two rules help when you follow the steps. A step of type `0d6aac8c` waits for all the steps before it. One of type `c9ad8ffd` waits for as many as its field `0xCED85689` says.
 
 ## The ringing phones
 

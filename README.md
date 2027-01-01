@@ -20,6 +20,12 @@ A cult in Grand Theft Auto VI meets at Lake Tallaloko, wears long-eared masks an
 | **[Meteorites](pages/meteorites.md)** | Zanda Burg hunts for a rock that lets them live longer, and a [retirement home](pages/meteorites.md#the-rock-works-sands-of-time) shows that it works. Also: is Kenton part of it? |
 | **[Hard drive video](pages/hard-drive-video.md)** | The man in Camila's blackmail video is probably the President. Also: what Cal may see at the end |
 
+## The story
+
+| Page | What you find there |
+|---|---|
+| **[Endings and after the story](pages/endings.md)** | The rules behind all 14 endings. Also: no side mission or mystery needs the ending, but [Jason's first car comes back](pages/endings.md#everything-thats-new) after some of them |
+
 ## Other mysteries
 
 These don't seem to belong to the cult.
@@ -43,7 +49,7 @@ Every claim has one of these words:
 - **Likely:** several details match, but nothing says it outright.
 - **Guess:** my own idea.
 
-Everything was read from game build 1.0.2.1 on December 31, 2026 and January 1, 2027. Almost nothing was tested in the game itself.
+Everything was read from game build 1.0.2.1 between December 31, 2026 and January 2, 2027. Almost nothing was tested in the game itself.
 
 ## Help out
 

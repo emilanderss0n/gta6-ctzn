@@ -1,4 +1,4 @@
-[Home](../README.md) · [Members](members.md) · [Slides](slides.md) · [Places](places.md) · [Alphabet](alphabet.md) · [Clones](clones.md) · [Meteorites](meteorites.md) · **Hard drive video** · [Other mysteries](other-finds.md) · [Check it yourself](check-it-yourself.md)
+[Home](../README.md) · [Members](members.md) · [Slides](slides.md) · [Places](places.md) · [Alphabet](alphabet.md) · [Clones](clones.md) · [Meteorites](meteorites.md) · **Hard drive video** · [Endings](endings.md) · [Other mysteries](other-finds.md) · [Check it yourself](check-it-yourself.md)
 
 # Hard drive video
 
@@ -49,7 +49,7 @@ Four clips show a computer screen, most likely Cal's. It decrypts **one** file i
 | Kill Méndez, then attack the penthouse with Brian's helicopter | Cal opens the file |
 | Take Méndez's deal | A scene called "swamp" instead. Méndez has killed them both there, and you see their skulls |
 
-Guides agree with this: [Leonida Gaming](https://leonidagaming.com/articles/gta-6-endings.html) writes that Cal's scene comes after every ending except the swamp.
+So Cal's scene comes after every ending except the swamp. [All the endings and their rules](endings.md)
 
 **Cal names the video himself. (Proven)** Before the attack he asks Jason and Lucia if the other files are better than the Camila Fuentes "snuff video", and wants to be the first to watch it. A snuff video shows a real killing. He hasn't seen it at that point, so he may just be joking.
 
@@ -69,4 +69,4 @@ It doesn't look like it. There's no mask, robe or sign in it, and the President 
 
 ---
 
-**Next:** [Other mysteries](other-finds.md)
+**Next:** [Endings and after the story](endings.md)
