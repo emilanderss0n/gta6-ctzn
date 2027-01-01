@@ -16,6 +16,7 @@ A cult in Grand Theft Auto VI meets at Lake Tallaloko, wears long-eared masks an
 - **The cult has its own alphabet.** Only K, Q and X are still missing. [See the alphabet](pages/alphabet.md)
 - **Node makes clones, and Zanda Burg orders copies of themself.** Burg also hunts for a meteorite to live longer. [See the chat](pages/clones-and-meteorites.md)
 - **The man in Camila's blackmail video is probably the President.** [See the video](pages/hard-drive-video.md)
+- **The ringing phones on Mount Kalaga** can ring all day, and the sound comes from a spot next to the phone. They don't seem to belong to the cult. [See the map](pages/ringing-phones.md)
 
 ## Pages
 
@@ -27,6 +28,7 @@ A cult in Grand Theft Auto VI meets at Lake Tallaloko, wears long-eared masks an
 | [Alphabet](pages/alphabet.md) | The letters so far and where they come from |
 | [Clones and meteorites](pages/clones-and-meteorites.md) | Node's computer, Burg's labs and Kenton |
 | [Hard drive video](pages/hard-drive-video.md) | Camila's blackmail video, the President and what Cal may see at the end |
+| [Ringing phones](pages/ringing-phones.md) | The three payphones on Mount Kalaga, a map and when they ring |
 | [Other finds](pages/other-finds.md) | Two hidden Morse messages and Scarlet Sun |
 | [Check it yourself](pages/check-it-yourself.md) | The files and ids behind each find |
 
@@ -42,7 +44,7 @@ Everything was read from game build 1.0.2.1 on December 31, 2026 and January 1, 
 
 ## Help out
 
-Do you know who the man on the slides is, where the Tallaloko Clubhouse stands, or what K, Q and X look like? [Open an issue](https://github.com/emilanderss0n/gta6-ctzn/issues).
+Do you know who the man on the slides is, where the Tallaloko Clubhouse stands, what K, Q and X look like, or what the phones on Mount Kalaga are for? [Open an issue](https://github.com/emilanderss0n/gta6-ctzn/issues).
 
 ## Credits
 

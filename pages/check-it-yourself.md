@@ -1,4 +1,4 @@
-[Home](../README.md) · [Members](members.md) · [The slides](slides.md) · [Places](places.md) · [Alphabet](alphabet.md) · [Clones and meteorites](clones-and-meteorites.md) · [Hard drive video](hard-drive-video.md) · [Other finds](other-finds.md) · **Check it yourself**
+[Home](../README.md) · [Members](members.md) · [The slides](slides.md) · [Places](places.md) · [Alphabet](alphabet.md) · [Clones and meteorites](clones-and-meteorites.md) · [Hard drive video](hard-drive-video.md) · [Ringing phones](ringing-phones.md) · [Other finds](other-finds.md) · **Check it yourself**
 
 # Check it yourself
 
@@ -56,6 +56,18 @@ All of these are joaat hashes of the lowercase word.
 | The screens and phone photos | `data/ttdb/ui/ttdb_ui.ttpf` |
 | The gas station | the model `nb_tpk_04_gas` |
 | Kenton's shop | the models that start with `ky32b_cha1b` |
+| The forest phones | `fh_shl_02_ec_forest_phone01`, `fh_shl_03_ec_forest_phone_02` and `fh_shl_03_ec_forest_phone_03` |
+| The bell of the phones | `audio.rpf/9ca9d83f6b873310.rpf/1c373cb58eff78a0` |
+
+## The ringing phones
+
+`vicerpf convert` also turns the sound settings into text: `audio.rpf/224809cfb0444ed7.rpf/1f59393d72ae05bb`. Follow the `uses` lines from one item to the next:
+
+| Item | What it is |
+|---|---|
+| `0x28FB5F1B`, `0x109FFF97`, `0xFE695B2A` | The three places the ring comes from. Position and size are four numbers from byte 40 |
+| `0xA352A81A` | The group all three share |
+| `0xA26FB14D` | The rule: distances at byte 60 and 64, hours in minutes at byte 68 and 70, pause at byte 76 |
 
 ---
 
