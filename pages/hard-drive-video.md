@@ -31,17 +31,33 @@ He used them, and then he needed somebody to blame. **(Likely)** The [cutscene l
 
 Abe says he didn't know, and that the State Department stopped answering him.
 
+The betrayal comes before any choice, so it's the same in every ending. What happens to the files is not: **(Proven)**
+
+- **With Méndez's deal,** a news report says he runs for city commissioner. So he probably uses the files. **(Likely)**
+- **When Lucia jumps off the causeway,** she signs papers with the prosecutor Danica Howard, and the TV says "Camila Fuentes changes tune".
+
 **Is he covering for Camila, because both are in the cult? (Guess)** Both have the mask, and she gains from it: the two people who know about her video go to jail. Against it: he blackmails her and keeps a copy behind her back, and no line I've read in these missions mentions the cult.
 
 ## What does Cal see at the end?
 
 Four clips show a computer screen, most likely Cal's. It decrypts **one** file in 7,476 parts, and the clips stop at "Open File". None of the clips I checked shows what's in it.
 
+**You don't see this in every ending. (Proven)** The game has two routes to the finale, and the credits script picks one scene for each:
+
+| Your choice | After the credits |
+|---|---|
+| Kill Méndez, then attack the penthouse with Brian's helicopter | Cal opens the file |
+| Take Méndez's deal | A scene called "swamp" instead. Méndez has killed them both there, and you see their skulls |
+
+Guides agree with this: [Leonida Gaming](https://leonidagaming.com/articles/gta-6-endings.html) writes that Cal's scene comes after every ending except the swamp.
+
+**Cal names the video himself. (Proven)** Before the attack he asks Jason and Lucia if the other files are better than the Camila Fuentes "snuff video", and wants to be the first to watch it. A snuff video shows a real killing. He hasn't seen it at that point, so he may just be joking.
+
 So this is a **guess** about what fits best:
 
 | Idea | What speaks for it | How strong |
 |---|---|---|
-| The rest of Camila's video, with the President's face | It comes from Giorgio's blackmail drive, and the clip stops before the face | Strongest |
+| The rest of Camila's video, with the President's face | It comes from Giorgio's blackmail drive, Cal asks to watch this video, and the clip stops before the face | Strongest |
 | Clones | Three angry phone posts tie Camila to clones or a secret lab. She has the cult's mask, just like Node, who makes the clones | Possible |
 | The cult | Giorgio owned the drive, and both he and Camila have the mask | Possible |
 | UFOs | One post says aliens made a deal with a President, but that's Russo, who died in 1965 | Weak |
