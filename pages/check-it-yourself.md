@@ -71,16 +71,20 @@ The scripts are in `pack/story000/story000_script.rpf/6f50e302767e8a04.rpf/`. `v
 | What | Where |
 |---|---|
 | The bunker's script | `91adbbd4a79baa2d.zscript` |
-| The mission that adds the bodies | `4f39e934537044e7.zscript`. It saves them under the number `-956071421`: 1 is Merle, 2 is Jason, 4 is Lucia, 8 is the stranger |
+| The mission that adds the bodies | `4f39e934537044e7.zscript`. It saves them under the number `-956071421`: 1 is Merle, 2 is Jason, 4 is Lucia, 8 is the double of CantCloneThis89 |
 | The ritual rule about Merle | `99d8d305ad6f32fc.zscript`, function `f_1cec7` |
 | Where the bodies lie | `pack/story000/story000_script.rpf/0f31641f422ecb7c.rpf/3cd36a8bd03cfc13.zmt` |
+| The body in the bunker | the outfit file `e5078fb0d002b206.zkit` |
+| CantCloneThis89 | the outfit file `731e24246c145492.zkit`. `fc9305a984f0837f.zscript` puts him in Node's house |
+| The head both share | `head_mr1_cau_194_m_full` |
 | The old doubles | `18bd18d050f7a220.zscript`. Their outfits are `b4dd40f6eed09579.zkit` (Jason) and `fc355568aede03d3.zkit` (Lucia) |
 | The PC screen | `data/ttdb/props/ttdb_props_2_3.ttpf/be43fa9187f5b5be` |
 | The whiteboard and the lab reports | the model `vk01_sbs_3_gfa_basement_branding_01` |
 
 | Value | Meaning |
 |---|---|
-| `0xFEEAC46A` | "noflushercorpse", the stranger's clothes |
+| `0xFEEAC46A` | "noflushercorpse", the clothes of the body in the bunker |
+| `0x68C195AD` | "noflusher", the clothes of the dead man in Node's house |
 | `0x5EB03C5D` | "drmerleflushed" |
 | `0x069F5891` | "jasonflushed" |
 | `0xC51207FC` | "luciaflushed" |

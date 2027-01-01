@@ -10,14 +10,28 @@ They lie at the bottom of the bunker on the Frampton Islands, -1782, 8536, 6. Th
 
 | Body | When it's there | Rockstar's name for it |
 |---|---|---|
-| A stranger | Always | `NoFlusherCorpse` |
+| [The double of CantCloneThis89](#the-stranger-is-cantclonethis89) | Always | `NoFlusherCorpse` |
 | Dr. Merle | After you flush him | `DrMerleFlushed` |
 | Jason | After Jason goes into the chamber | `JasonFlushed` |
 | Lucia | After Lucia goes into the chamber | `LuciaFlushed` |
 
-- **The stranger is a No Flusher.** That's the name of his clothes in the files. Nobody else in the game's scenes uses his model, so I can't say who he is. **(Proven)**
 - **The mission adds your character's body** in the same step that sends you home. **(Proven)**
 - It matches what you see in the game: [VGC](https://www.videogameschronicle.com/guide/gta-6-frampton-islands-bunker-code/) found one body before the mission and three after.
+
+## The stranger is CantCloneThis89
+
+![The stranger, Node's photo and CantCloneThis89](../images/stranger.jpg)
+
+Guides call the first body an unknown bald man. He has the face of CantCloneThis89, the man who warns everyone about clones. The sewage plant knows him as [number 01079](clones-and-meteorites.md#number-01079).
+
+- **Same man:** both use head number 194, the same eyebrows and the same briefs. All 58 pictures and models in the stranger's file are also in the other man's file. Dr. Merle, as a comparison, shares 44. **(Proven)**
+- **Same names:** the stranger's clothes are called `NoFlusherCorpse`. The dead man in Node's house, 816, 438, 3, wears `NoFlusher`. **(Proven)**
+- **There are two of him.** The body is in the bunker from the start of the game, while CantCloneThis89 is still writing to you. **(Likely)**
+- **Node's photo** of a bald man in yellow liquid looks like the same person. It may even be taken in the bunker. **(Guess)**
+
+**Which one is the original?** The files don't say. The bunker seems to hold the originals of Merle, Jason and Lucia, so the body is probably the real man. But he's bald, so he could also be a failed copy. **(Guess)**
+
+Seven crowds in the game use head 194 too, so the face alone wouldn't prove it. The names, the clothes and the places do.
 
 ## The new Merle isn't human
 
@@ -88,7 +102,7 @@ They fit the clone theme, but nothing ties them to Node or the plant. They're pr
 
 - **Zephyr:** the Zephyr Islands, -7244, 5846, have a raw sewage dump right next to them, with pipes at -6955, 5500. It may be the dump they had to move. **(Guess)** A meteorite lies in one of the pipes. ([YouTube](https://www.youtube.com/shorts/NQhxYGmWKu8))
 - **Bialke:** I found no place with that name on the map or in the game's text. There's no second bunker of this kind in this version either.
-- **The stranger:** which No Flusher is he?
+- **CantCloneThis89:** which of the two is the original?
 
 ---
 
