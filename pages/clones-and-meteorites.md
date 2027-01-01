@@ -34,6 +34,17 @@ The waste water plant writes to Node that "#01079" works out of a storage unit i
 | 4 | -7627, -4806, -24 |
 | 5 | -1444, -6874, -37 |
 
+## The rock works: Sands of Time
+
+Sands of Time is a retirement home in Waning Sands. A woman sits outside by the beach, 444, 4547, 4. She looked middle-aged when I met her. She handed me her rock, turned very old at once and died.
+
+- **Her words:** "I found it on the roof. Ever since, I've felt like a new woman!" **(Proven)**
+- **Two pieces came down here.** There's a crash trail on the roof, 319, 4433, 27, and another piece in the pond, 387, 4458. **(Proven)**
+- **The laptop tells the rest,** 336, 4414, 4. The residents get "quite hostile" about their rocks. The to-do list next to the emails says "Condolence message x14", "Fishpond contamination" and "Rock confiscation". **(Proven)**
+- **The home hides it.** A manager wants to keep the rocks secret, even from the home's own lawyers. **(Proven)**
+
+So the rock seems to keep people young, but only while they hold it. **(Likely)** That is what Burg is looking for, who writes in a work email: "I'm living eternally up here". No text at the home names Burg or the cult. **(Proven)**
+
 ## Is Kenton part of it?
 
 ![Kenton's photo next to Camila Fuentes](../images/kenton-photo.jpg)

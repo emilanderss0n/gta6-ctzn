@@ -57,6 +57,11 @@ All of these are joaat hashes of the lowercase word.
 | The gas station | the model `nb_tpk_04_gas` |
 | Kenton's shop | the models that start with `ky32b_cha1b` |
 | The forest phones | `fh_shl_02_ec_forest_phone01`, `fh_shl_03_ec_forest_phone_02` and `fh_shl_03_ec_forest_phone_03` |
+| The curse paintings | `ec_ghost_hotel_dtl` in the hotel and `int_abd_1_rt_decals` in Benson Rentals |
+| The wrecks | the models that start with `sea_tr_05_bermuda` and `sea_tr_05_ec_bermuda_wreck` |
+| The Leviathan's skull | `tr_mari_02_ec_giant_seacreature_skel01` |
+| The crash at the retirement home | `ec_oldfolkshomemystery_04_rooftop` |
+| The framed tower photo | `int_off_1_watchtower_mystry_frame` and `int_trl_2_gfa_watchtower_mystry_frame` |
 | The bell of the phones | `audio.rpf/9ca9d83f6b873310.rpf/1c373cb58eff78a0` |
 
 ## The ringing phones
