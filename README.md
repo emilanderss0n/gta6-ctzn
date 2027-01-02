@@ -18,7 +18,7 @@ A cult in Grand Theft Auto VI meets at Lake Tallaloko, wears long-eared masks an
 | **[Alphabet](pages/alphabet.md)** | The cult's own letters and its riddle. Only K, Q and X are still missing |
 | **[Clones](pages/clones.md)** | Node's sewage plant copies people under the name Project Remus. The Final Flush leaves [your own body](pages/clones.md#the-bodies-in-the-bunker) in the Frampton bunker, the [unknown bald man](pages/clones.md#number-01079-cantclonethis89) there is CantCloneThis89, and the [new Dr. Merle](pages/clones.md#the-new-dr-merle-isnt-human) doesn't count as human. Also: the [old doubles](pages/clones.md#the-old-doubles-thats-my-face) who shout "That's my face!" |
 | **[Meteorites](pages/meteorites.md)** | Zanda Burg hunts for a rock that lets them live longer, and a [retirement home](pages/meteorites.md#the-rock-works-sands-of-time) shows that it works. Also: is Kenton part of it? |
-| **[Hard drive video](pages/hard-drive-video.md)** | The man in Camila's blackmail video is probably the President. Also: what Cal may see at the end |
+| **[Hard drive video](pages/hard-drive-video.md)** | Camila's blackmail video was filmed in the President's office, so the man in it is almost certainly him. Also: what Cal may see at the end |
 
 ## The story
 

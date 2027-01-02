@@ -42,10 +42,10 @@ const rows = [
 		["How sure", "The outfits are in the files."]
 	] },
 	{ tie: ["camila", "giorgio"], column: 4, title: "Giorgio blackmails Camila", picture: "../images/hard-drive-video.jpg", facts: [
-		["With what", "A video on the hard drive from the bag Jason and Lucia took. It shows her in an office with a man in a navy suit who puts his hands on her shoulders."],
-		["Who is he?", "Probably the President. The game has a character file for him, and his only full outfit is the same: navy suit, white shirt, tie and a gold ring. His face never shows."],
+		["With what", "A video on the hard drive from the bag Jason and Lucia took. It shows her in the President's office with a man in a navy suit who puts his hands on her shoulders."],
+		["Who is he?", "Almost certainly the President. The video was filmed in his office: the flag, plates and books behind her match the room in the files. His only full outfit is the same too: navy suit, white shirt, tie and a gold ring. His face never shows."],
 		["What he wants", "She has to let him run a giant cocaine smuggling operation. Later he also has her stop the police search for Jason and Lucia."],
-		["How sure", "The blackmail is in the game's own mission summaries. That the man is the President is my reading."]
+		["How sure", "The blackmail is in the game's own mission summaries. The office is proven by comparing the room with the video. That the man is the President himself is my reading."]
 	] },
 	{ id: "giorgio", kind: "is-mask", row: 4, column: 5, title: "Giorgio Gallo", role: "Shipping boss, owner of Bilgeco", now: "Presumed dead", facts: [
 		["Tie to the group", outfits],

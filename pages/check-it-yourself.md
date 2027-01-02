@@ -59,6 +59,7 @@ vicerpf refs "GAME" masksmasquerade_mr1_011_fc_un_full
 |---|---|
 | The film on the projector | `pack/story000_restofworld/story000_restofworld.rpf/movies/cutscene_exclusive/puzzth_projector.bk2` |
 | The hard drive video | `pack/story000/story000.rpf/movies/cutscene_exclusive/air_drone_ext_bnk1_01.bk2` to `03` |
+| The President's office | `levels.rpf/levels/americas/interiors/instanced/int_off_interiors_metadata.rpf/int_off_3.ztyp`, and the models that start with `int_off_3b_president_office` |
 | The screen at the end | `bil_pent_bnk_friend_files_01.bk2` to `04`, in the same folder |
 | The cutscenes | `pack/story000/story000.rpf/anim/cinematic/animscene/` |
 | The screens and phone photos | `data/ttdb/ui/ttdb_ui.ttpf` |

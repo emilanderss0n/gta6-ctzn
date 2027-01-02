@@ -10,10 +10,27 @@ Giorgio Gallo blackmails Senator Camila Fuentes with a video on a hard drive. Ka
 
 Camila films herself in an office with a US flag, puts on lipstick and wipes her nose. She sits down on a green sofa. Two men in suits come in, and one of them puts his hands on her shoulders. There the video stops. His face never shows.
 
+## Where was it filmed?
+
+**In the President's office. (Proven)**
+
+The game files hold an office that you can't walk into. It floats at **-1384, 618, 822**, high above the city. I rebuilt it from the files and put a camera where Camila's phone would be:
+
+![Camila's video next to the office from the same angle](../images/presidents-office-match.jpg)
+
+The flag, the orange and the olive disc, the blue and white plate and the books are all in the same places. The rug in this room has the seal of the President of the United States:
+
+![The President's office with the seal on the rug and the same shelf on the left](../images/presidents-office.jpg)
+
+The sofas are white here only because the game adds their color later. In the video the sofa is green.
+
+I found no script, mission or cutscene that uses the room, so it was probably built for recordings like this one. **(Likely)** [LeonidaPedia](https://leonidapedia.wiki/easter-eggs/new-an-oval-office-floating-820-m-above-downtown-vice-city) lists the floating office too and knows no way to reach it.
+
 ## Who is the man?
 
-**Probably the President. (Likely)**
+**Almost certainly the President. (Likely)** His face never shows, so this last step stays open.
 
+- **It's his office.** See above.
 - **His outfit matches.** The game has a character file called `cs_the_president`. His only full outfit is a navy suit, a white dress shirt, a tie and a gold ring.
 - **He's in no live cutscene I could find.** I searched 128 cutscene archives. Karim is in 13 of them, the President in none. So he was probably made for a recording like this one.
 - **The pardon is no proof.** Giorgio promises Jason and Lucia a full Presidential pardon, but later he tells Lucia that all of it was a lie. So it doesn't show that he has something on the President. **(Proven)**
